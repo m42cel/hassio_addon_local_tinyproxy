@@ -1,7 +1,8 @@
 name: TinyProxy
 description: Proxy server
-version: 1.0.1
+version: 1.0.2
 slug: tinyproxy
+url: https://github.com/m42cel/hassio_addon_local_tinyproxy
 init: false
 arch:
   - aarch64
